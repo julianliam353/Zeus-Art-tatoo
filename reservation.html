@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014"><meta name="description" content="ZEUS ART TATOO — tatouage, piercing et créations personnalisées à Douala, Yaoundé et Limbé. Sur rendez-vous.">
+<title>Réservation | ZEUS ART TATOO</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/reservation.css">
+</head><body>
+
+<div class="topline"></div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><strong>ZEUS</strong><span>ART TATOO</span></a>
+<div class="nav-actions"><button class="lang-btn" id="langToggle" aria-label="Change language">EN</button><button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div>
+</div></header>
+<div class="menu-overlay" id="menuOverlay"></div>
+<aside class="menu-panel" id="menuPanel"><nav>
+<a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+<a href="apropos.html" data-fr="À propos" data-en="About">À propos</a>
+<a href="prestations.html" data-fr="Prestations" data-en="Services">Prestations</a>
+<a href="galerie.html" data-fr="Galerie" data-en="Gallery">Galerie</a>
+<a href="reservation.html" data-fr="Réservation" data-en="Booking">Réservation</a>
+<a href="contact.html" data-fr="Contact" data-en="Contact">Contact</a>
+</nav></aside>
+
+<main>
+<section class="page-hero"><div class="container reveal"><div class="eyebrow" data-fr="Uniquement sur rendez-vous" data-en="Appointment only">Uniquement sur rendez-vous</div><h1 data-fr="Parlons de votre projet." data-en="Let's talk about your idea.">Parlons de votre projet.</h1><p data-fr="Remplissez les informations ci-dessous. Votre demande sera préparée dans WhatsApp pour être envoyée à notre équipe." data-en="Fill in the details below. Your request will be prepared in WhatsApp for you to send to our team.">Remplissez les informations ci-dessous. Votre demande sera préparée dans WhatsApp pour être envoyée à notre équipe.</p></div></section>
+<section class="section"><div class="container split"><form id="bookingForm" class="contact-box reveal"><div class="form-grid">
+<div class="field"><label for="name" data-fr="Votre nom" data-en="Your name">Votre nom</label><input id="name" required placeholder="Nom complet"></div>
+<div class="field"><label for="city" data-fr="Ville" data-en="City">Ville</label><select id="city" required><option value="">Choisir / Choose</option><option>Douala</option><option>Yaoundé</option><option>Limbé</option></select></div>
+<div class="field"><label for="service" data-fr="Prestation" data-en="Service">Prestation</label><select id="service" required><option value="">Choisir / Choose</option><option>Tatouage permanent</option><option>Tatouage temporaire</option><option>Tatouage personnalisé</option><option>Recouvrement / Cover-up</option><option>Piercing</option><option>Dessin de motif</option></select></div>
+<div class="field"><label for="placement" data-fr="Zone souhaitée" data-en="Body placement">Zone souhaitée</label><input id="placement" placeholder="Ex. avant-bras / e.g. forearm"></div>
+<div class="field"><label for="date" data-fr="Date souhaitée" data-en="Preferred date">Date souhaitée</label><input id="date" type="date"></div>
+<div class="field full"><label for="details" data-fr="Décrivez votre idée" data-en="Describe your idea">Décrivez votre idée</label><textarea id="details" placeholder="Style, dimensions, références..."></textarea></div>
+<div class="field full"><button class="btn" type="submit" data-fr="Continuer sur WhatsApp ↗" data-en="Continue on WhatsApp ↗">Continuer sur WhatsApp ↗</button></div>
+</div><p class="notice" data-fr="Aucun rendez-vous n'est confirmé automatiquement. L'équipe vous répondra pour confirmer les détails." data-en="No appointment is confirmed automatically. The team will reply to confirm the details.">Aucun rendez-vous n'est confirmé automatiquement. L'équipe vous répondra pour confirmer les détails.</p></form>
+<div class="reveal"><div class="eyebrow" data-fr="À savoir" data-en="Please note">À savoir</div><div class="section-head"><h2 data-fr="Le rendez-vous d'abord." data-en="Appointment first.">Le rendez-vous d'abord.</h2><p data-fr="Le studio reçoit exclusivement sur rendez-vous. Envoyez votre demande via WhatsApp afin de discuter de votre projet, du lieu et des disponibilités." data-en="The studio operates by appointment only. Send your request via WhatsApp to discuss your project, location and availability.">Le studio reçoit exclusivement sur rendez-vous. Envoyez votre demande via WhatsApp afin de discuter de votre projet, du lieu et des disponibilités.</p></div><a class="btn btn-outline" href="https://wa.me/237691623739" target="_blank" rel="noopener">WhatsApp +237 691 623 739</a></div></div></section>
+</main>
+
+<footer class="footer"><div class="container footer-inner"><div><strong>ZEUS ART TATOO</strong><br><span data-fr="L'art de marquer votre histoire." data-en="The art of marking your story.">L'art de marquer votre histoire.</span></div><div>Douala · Yaoundé · Limbé</div><div>WhatsApp : +237 691 623 739</div><div>© <span id="year"></span> ZEUS ART TATOO</div></div></footer>
+
+<script src="js/main.js"></script><script src="js/reservation.js"></script>
+</body></html>
